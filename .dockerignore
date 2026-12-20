@@ -1,3 +1,16 @@
 # ATELIER — TODO : listez ici tout ce qui ne doit PAS être envoyé au build Docker.
 # Indices : l'historique Git, les environnements virtuels Python, les caches,
 # les fichiers de secrets, les tests...
+.git
+.gitignore
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+.env
+.env.*
+tests
+.github
+Dockerfile
+compose.yml
